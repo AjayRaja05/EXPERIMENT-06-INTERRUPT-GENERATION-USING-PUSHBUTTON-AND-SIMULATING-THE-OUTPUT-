@@ -86,7 +86,6 @@ https://engineeringxpert.com/wp-content/uploads/2022/04/26.png
 ![image](https://user-images.githubusercontent.com/36288975/233856904-99eb708a-c907-4595-9025-c9dbd89b8879.png)
 
 
-  
 
 ## STM 32 CUBE PROGRAM :
 ```
@@ -327,10 +326,9 @@ void assert_failed(uint8_t *file, uint32_t line)
 
  
  
- ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
- <img width="798" height="614" alt="image" src="https://github.com/user-attachments/assets/aae89a5d-053e-4f17-a8f4-c4917b980cb9" />
+## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
+<img width="798" height="614" alt="image" src="https://github.com/user-attachments/assets/aae89a5d-053e-4f17-a8f4-c4917b980cb9" />
 
- 
  
 ## Result :
 Interfacing a push button and interrupt genrateion is simulated using proteus 
